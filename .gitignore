@@ -1,0 +1,4 @@
+node_modules/
+be/.env
+*.env
+dist/
